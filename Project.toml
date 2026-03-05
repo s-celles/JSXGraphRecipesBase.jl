@@ -1,0 +1,7 @@
+name = "JSXGraphRecipesBase"
+uuid = "bd634f59-a37b-43f6-973f-3a9fc2996b03"
+version = "0.1.0"
+authors = ["Sebastien Celles <s.celles@gmail.com>"]
+
+[compat]
+julia = "1.10"
