@@ -1,6 +1,6 @@
 # JSXGraphRecipesBase.jl
 
-Lightweight interface package for defining [JSXGraph.jl](https://github.com/s-celles/JSXGraph.jl) recipes.
+Lightweight interface package for defining [JSXGraph.jl](https://github.com/JuliaJSXGraph/JSXGraph.jl) recipes.
 
 External packages can depend on this package (instead of JSXGraph.jl itself) to define how their custom types are rendered on a JSXGraph board via the `@jsxrecipe` macro.
 
